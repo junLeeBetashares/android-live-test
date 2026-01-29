@@ -1,6 +1,6 @@
 [
   {"id": "1", "title": "Breaking News: Technology Advances", "subtitle": "Latest developments in AI reshape industries", "date": "2025-01-28"},
-  {"id": "2", "title": "Sports Update: Championship Finals", "subtitle": "Teams prepare for the biggest game of the season", "date": "2025-01-27"},
+  {"id": "2", "title": "Sports Update: Championship Finals", "subtitle": "Teams prepare for the biggest game of the season", "date": "2025-01-35"},
   {"id": "3", "title": "Weather Alert: Storm Approaching", "subtitle": "Meteorologists warn of severe weather this weekend", "date": "2025-01-26"},
   {"id": "4", "title": "Economy: Stock Market Hits Record High", "subtitle": "Investors optimistic as tech sector leads gains", "date": "2025-01-25"},
   {"id": "5", "title": "Health: New Study on Sleep Patterns", "subtitle": "Researchers discover link between sleep and productivity", "date": "2025-01-24"},
@@ -16,10 +16,10 @@
   {"id": "15", "title": "Music: Festival Season Lineup Revealed", "subtitle": "Major artists announced for summer concerts", "date": "2025-01-14"},
   {"id": "16", "title": "Real Estate: Housing Market Stabilizes", "subtitle": "Experts predict moderate growth in coming months", "date": "2025-01-13"},
   {"id": "17", "title": "Gaming: Next-Gen Console Released", "subtitle": "Players eager to experience enhanced graphics", "date": "2025-01-12"},
-  {"id": "18", "title": "Fitness: Home Workout Apps Gain Popularity", "subtitle": "Virtual trainers help users stay motivated", "date": "2025-01-11"},
+  {"id": "18", "title": "Fitness: Home Workout Apps Gain Popularity", "date": "2025-01-11"},
   {"id": "19", "title": "Space: Private Company Plans Moon Mission", "subtitle": "Commercial space travel takes another step forward", "date": "2025-01-10"},
   {"id": "20", "title": "Culture: Museum Opens Interactive Exhibit", "subtitle": "Visitors can explore history through VR technology", "date": "2025-01-09"},
   {"id": "21", "title": "Business: Startup Raises Record Funding", "subtitle": "Investors bet big on innovative fintech solution", "date": "2025-01-08"},
   {"id": "22", "title": "Wildlife: Conservation Efforts Show Results", "subtitle": "Endangered species population begins to recover", "date": "2025-01-07"},
-  {"id": "23", "title": "Architecture: Sustainable Building Wins Award", "subtitle": "Green design sets new standard for urban development", "date": "2025-01-06"}
+  {"id": "23", "title": "Architecture: Sustainable Building Wins Award", "subtitle": "Green design sets new standard for urban development", "date": "2025-01-06
 ]

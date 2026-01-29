@@ -14,6 +14,7 @@ class ArticleRepositoryImpl(
         return try {
             val dtos = remoteDataSource.getArticles()
             val articles = mapper.mapToDomainList(dtos)
+            Thread.sleep(10000)
             Result.success(articles)
         } catch (e: Exception) {
             Result.failure(e)

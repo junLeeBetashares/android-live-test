@@ -62,8 +62,6 @@ class ArticleListActivity : ComponentActivity() {
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ArticleListScreen(viewModel: ArticleListViewModel) {
-    val uiState by viewModel.uiState.collectAsStateWithLifecycle()
-
     Scaffold(
         topBar = {
             TopAppBar(
@@ -75,23 +73,6 @@ fun ArticleListScreen(viewModel: ArticleListViewModel) {
             )
         }
     ) { innerPadding ->
-        when (val state = uiState) {
-            is ArticleListUiState.Loading -> {
-                LoadingContent(modifier = Modifier.padding(innerPadding))
-            }
-            is ArticleListUiState.Success -> {
-                ArticleListContent(
-                    articles = state.articles,
-                    modifier = Modifier.padding(innerPadding)
-                )
-            }
-            is ArticleListUiState.Error -> {
-                ErrorContent(
-                    message = state.message,
-                    modifier = Modifier.padding(innerPadding)
-                )
-            }
-        }
     }
 }
 
@@ -102,22 +83,6 @@ fun LoadingContent(modifier: Modifier = Modifier) {
         contentAlignment = Alignment.Center
     ) {
         CircularProgressIndicator()
-    }
-}
-
-@Composable
-fun ArticleListContent(
-    articles: List<DisplayArticle>,
-    modifier: Modifier = Modifier
-) {
-    LazyColumn(
-        modifier = modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp)
-    ) {
-        items(articles, key = { it.id }) { article ->
-            ArticleListItem(article = article)
-        }
     }
 }
 
