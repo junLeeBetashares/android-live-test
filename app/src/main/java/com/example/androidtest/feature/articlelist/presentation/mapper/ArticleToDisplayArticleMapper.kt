@@ -15,8 +15,7 @@ class ArticleToDisplayArticleMapper {
         return DisplayArticle(
             id = article.id,
             displayTitle = article.title,
-            displaySubtitle = article.subtitle,
-            displayDate = formatDate(article.date)
+            displaySubtitle = article.subtitle
         )
     }
 
