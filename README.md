@@ -4,7 +4,7 @@
 
 The objectives are to:
 - debug this Android codebase and get the app into a working state
-- display a list of articles on the screen using the provided mock data
+- display a list of articles on the screen using the provided mock data (raw/articles.json)
 - use Jetpack Compose, MVVM and clean architecture
 
 ---
