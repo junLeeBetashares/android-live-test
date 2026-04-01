@@ -1,4 +1,4 @@
-# Live Coding Test
+# Live Coding Test Part 1
 
 ## Overview
 
@@ -6,6 +6,7 @@ The objectives are to:
 - debug this Android codebase and get the app into a working state
 - display a list of articles on the screen using the provided mock data (raw/articles.json)
 - use Jetpack Compose, MVVM and clean architecture
+- the use of AI is not permitted for the first part of this test.
 
 ---
 
@@ -23,4 +24,13 @@ The objectives are to:
 
 ### Expected Behavior
 
-- The user can launch the app and click on the "View Articles" button to see a list of articles
+- The user can launch the app and click on the "View Articles" button to see a list of articles.
+
+--- 
+
+# Part 2
+
+## Stretch Goal
+
+- Add a details screen which displays the article title, subtitle and description.
+- You may use AI to generate the article details screen.
